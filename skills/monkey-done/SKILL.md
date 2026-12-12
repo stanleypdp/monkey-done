@@ -1,6 +1,6 @@
 ---
 name: monkey-done
-description: Shows, explains, turns off or fixes the monkey puppet ASCII art that the monkey-done plugin prints in the terminal when Claude Code or Codex finishes a turn. Use it whenever the person mentions the monkey, the monkey puppet meme, the "done" ASCII art, the end-of-turn banner, or asks how to see that the agent has finished, or wants to mute, re-enable, uninstall or troubleshoot it, even if they don't name the plugin.
+description: Shows, explains, mutes or fixes the monkey puppet ASCII art that the monkey-done plugin prints in the terminal when Claude Code or Codex finishes a turn. Use it whenever the person mentions the monkey, the monkey puppet meme, the done banner, a notification when Claude is finished, or asks how to tell that the agent has finished, or wants to mute, re-enable, uninstall or troubleshoot it, even if they don't name the plugin.
 ---
 
 # Monkey done
