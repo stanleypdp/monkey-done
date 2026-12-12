@@ -43,7 +43,8 @@ in Claude Code: `claude plugin disable monkey-done`; in Codex, remove the
 3. Check that `MONKEY_DONE` isn't set to `off`.
 4. In `claude -p` (non-interactive) runs nothing is shown on purpose.
 
-**The art looks broken.** The banner is 124 columns wide. A narrower terminal
+**The art looks broken.** The banner is 124 columns wide and Claude Code
+indents it, so it needs about 130 columns. A narrower terminal
 wraps the lines; widen the window or lower the font size. Use a monospace
 font.
 

@@ -138,8 +138,9 @@ new session after installing, and make sure `MONKEY_DONE` isn't `off`.
 Nothing shows in non-interactive `claude -p` runs.
 
 **The lines are broken.**
-The art is 124 columns wide. In a narrower window the lines wrap; widen the
-terminal or lower the font size.
+The art is 124 columns wide and Claude Code indents it, so the window needs
+about 130 columns. In a narrower one the lines wrap; widen the terminal or
+lower the font size.
 
 **Can I use my own picture?**
 Edit `assets/monkey.txt` (plain ASCII) and run `python3 scripts/build_json.py`.
@@ -206,7 +207,8 @@ zakończenia tury.
 
 ### Wskazówki
 
-- Małpka ma 124 kolumny szerokości. W węższym oknie linie się zawiną.
+- Małpka ma 124 kolumny, a Claude Code dodaje wcięcie, więc okno powinno mieć
+  około 130 kolumn. W węższym linie się zawiną.
 - W trybie `claude -p` nic się nie wyświetla.
 - Skill `monkey-done`: poproś Claude'a „pokaż małpkę” albo „wyłącz małpkę”.
 - Własna grafika: edytuj `assets/monkey.txt` i uruchom `python3 scripts/build_json.py`.
