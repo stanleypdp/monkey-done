@@ -1,9 +1,9 @@
 #!/bin/sh
 # monkey-done for Codex CLI: registers a Stop hook in ~/.codex/hooks.json
-# Usage: curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install-codex.sh | sh
+# Usage: curl -fsSL https://raw.githubusercontent.com/stanleypdp/monkey-done/main/install-codex.sh | sh
 #        sh install-codex.sh --uninstall
 set -e
-RAW="https://raw.githubusercontent.com/__OWNER__/__REPO__/main"
+RAW="https://raw.githubusercontent.com/stanleypdp/monkey-done/main"
 CODEX_DIR="${CODEX_HOME:-$HOME/.codex}"
 DEST="$CODEX_DIR/monkey-done"
 HOOKS="$CODEX_DIR/hooks.json"

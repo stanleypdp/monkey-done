@@ -1,6 +1,6 @@
 {
   "name": "monkey-done",
-  "owner": { "name": "Piotr", "url": "https://github.com/__OWNER__" },
+  "owner": { "name": "Piotr", "url": "https://github.com/stanleypdp" },
   "metadata": { "description": "The monkey puppet tells you Claude is done." },
   "plugins": [
     {

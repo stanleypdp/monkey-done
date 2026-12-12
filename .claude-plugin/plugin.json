@@ -2,9 +2,9 @@
   "name": "monkey-done",
   "version": "1.0.0",
   "description": "Shows the monkey puppet meme as ASCII art in your terminal every time Claude finishes its turn, so you can see at a glance that the work is done.",
-  "author": { "name": "Piotr", "url": "https://github.com/__OWNER__" },
-  "homepage": "https://github.com/__OWNER__/__REPO__",
-  "repository": "https://github.com/__OWNER__/__REPO__",
+  "author": { "name": "Piotr", "url": "https://github.com/stanleypdp" },
+  "homepage": "https://github.com/stanleypdp/monkey-done",
+  "repository": "https://github.com/stanleypdp/monkey-done",
   "license": "MIT",
   "keywords": ["stop-hook", "notification", "ascii-art", "meme", "monkey-puppet"]
 }

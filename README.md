@@ -42,16 +42,16 @@ małpka z mema „monkey puppet”. Od razu widać, że agent skończył i czeka
 **Claude Code** (jedno polecenie w terminalu):
 
 ```sh
-claude plugin marketplace add __OWNER__/__REPO__ && claude plugin install monkey-done@monkey-done
+claude plugin marketplace add stanleypdp/monkey-done && claude plugin install monkey-done@monkey-done
 ```
 
-albo w sesji Claude Code: `/plugin marketplace add __OWNER__/__REPO__`, potem
+albo w sesji Claude Code: `/plugin marketplace add stanleypdp/monkey-done`, potem
 `/plugin install monkey-done@monkey-done`. Działa od następnej sesji.
 
 **Codex CLI** (jedno polecenie, potrzebny `python3`):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install-codex.sh | sh
+curl -fsSL https://raw.githubusercontent.com/stanleypdp/monkey-done/main/install-codex.sh | sh
 ```
 
 Potem w Codex wpisz raz `/hooks` i zaufaj hookowi monkey-done (Codex wymaga
@@ -70,7 +70,7 @@ tokenów i nie zmienia pracy agenta. Hook nigdy nie blokuje zakończenia tury.
 - Na stałe w Claude Code: `claude plugin disable monkey-done` albo
   `claude plugin uninstall monkey-done`.
 - W Codex: `sh install-codex.sh --uninstall` (albo
-  `curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install-codex.sh | sh -s -- --uninstall`).
+  `curl -fsSL https://raw.githubusercontent.com/stanleypdp/monkey-done/main/install-codex.sh | sh -s -- --uninstall`).
 
 ## Wskazówki
 
@@ -93,16 +93,16 @@ done and waiting for you.
 **Claude Code** (one command):
 
 ```sh
-claude plugin marketplace add __OWNER__/__REPO__ && claude plugin install monkey-done@monkey-done
+claude plugin marketplace add stanleypdp/monkey-done && claude plugin install monkey-done@monkey-done
 ```
 
-or inside a session: `/plugin marketplace add __OWNER__/__REPO__`, then
+or inside a session: `/plugin marketplace add stanleypdp/monkey-done`, then
 `/plugin install monkey-done@monkey-done`. It works from the next session on.
 
 **Codex CLI** (one command, needs `python3`):
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/__OWNER__/__REPO__/main/install-codex.sh | sh
+curl -fsSL https://raw.githubusercontent.com/stanleypdp/monkey-done/main/install-codex.sh | sh
 ```
 
 Then run `/hooks` once in Codex and trust the monkey-done hook (Codex asks for
