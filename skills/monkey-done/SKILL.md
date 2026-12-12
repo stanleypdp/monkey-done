@@ -1,14 +1,14 @@
 ---
 name: monkey-done
-description: Shows, explains, mutes or fixes the monkey puppet ASCII art that the monkey-done plugin prints in the terminal when Claude Code or Codex finishes a turn. Use it whenever the person mentions the monkey, the monkey puppet meme, the done banner, a notification when Claude is finished, or asks how to tell that the agent has finished, or wants to mute, re-enable, uninstall or troubleshoot it, even if they don't name the plugin.
+description: Shows, explains, mutes or fixes the monkey puppet ASCII art that the monkey-done plugin prints in the terminal when Claude Code or Codex finishes a turn. Use it whenever the person mentions the monkey, the monkey puppet meme, the done banner, a notification when Claude is finished, or asks how to tell that the agent has finished or which of several terminals is done, or wants to mute, re-enable, uninstall or troubleshoot it, even if they don't name the plugin.
 ---
 
 # Monkey done
 
 The monkey-done plugin adds one `Stop` hook. Every time the agent finishes a
 turn, the hook prints the two-panel monkey puppet meme (`assets/monkey.txt`)
-in the terminal, so the person can tell from across the room that the work is
-done. The skill exists so that you can answer questions about that banner and
+in the terminal, so a person with several terminal windows open can see which
+session has finished. The skill exists so that you can answer questions about that banner and
 change its behaviour without guessing.
 
 ## How it works
@@ -43,7 +43,7 @@ in Claude Code: `claude plugin disable monkey-done`; in Codex, remove the
 3. Check that `MONKEY_DONE` isn't set to `off`.
 4. In `claude -p` (non-interactive) runs nothing is shown on purpose.
 
-**The art looks broken.** The banner is 123 columns wide. A narrower terminal
+**The art looks broken.** The banner is 124 columns wide. A narrower terminal
 wraps the lines; widen the window or lower the font size. Use a monospace
 font.
 

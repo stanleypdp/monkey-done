@@ -11,7 +11,7 @@
     {
       "name": "monkey-done",
       "source": "./",
-      "description": "See when Claude Code is finished: monkey puppet ASCII art after every turn.",
+      "description": "See which Claude Code terminal has finished: monkey puppet ASCII art at the end of every turn.",
       "version": "1.0.0",
       "category": "productivity",
       "keywords": [

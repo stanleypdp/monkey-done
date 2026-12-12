@@ -4,10 +4,11 @@
 [![Codex CLI](https://img.shields.io/badge/Codex%20CLI-hook-111111)](#install-in-codex-cli)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
-**monkey-done** is a Claude Code plugin (with a Codex CLI installer) that prints
-the monkey puppet meme as ASCII art in your terminal every time the agent
-finishes its turn. You look over at the terminal and know right away whether
-Claude is still working or waiting for you.
+With several terminal windows open, it's hard to tell which Claude Code session
+has finished and which is still working. **monkey-done** is a Claude Code plugin
+(with a Codex CLI installer) that prints the monkey puppet meme as ASCII art at
+the end of every finished turn. The window with the monkey at the bottom is the
+one waiting for you.
 
 ```sh
 claude plugin marketplace add stanleypdp/monkey-done && claude plugin install monkey-done@monkey-done
@@ -51,13 +52,16 @@ claude plugin marketplace add stanleypdp/monkey-done && claude plugin install mo
 |____________________________________________________________||____________________________________________________________|
 ```
 
-## Why
+## The problem: which terminal is done?
 
-Long agent runs end quietly. The last tool call scrolls by, the prompt comes
-back, and from across the room it looks the same as a run that is still
-going. monkey-done puts a 35-line picture under the final answer, so a
-finished turn is impossible to miss. Left panel: the monkey glances sideways.
-Right panel: it looks away, like the meme.
+You run Claude Code in four terminal windows. One has finished, two are still
+working, and one finished ten minutes ago. At a glance they look alike: a wall
+of text with a prompt under it. So you click through the windows and read the
+last lines of each one.
+
+monkey-done puts a 35-line picture under the final answer, big enough to
+recognise without reading anything. It appears each time Claude finishes
+answering and hands control back to you, so a long session shows it many times.
 
 ## Install in Claude Code
 
@@ -114,6 +118,11 @@ Node, Python or jq at runtime.
 
 ## FAQ
 
+**How do I know which Claude Code terminal has finished?**
+Install monkey-done and look for the monkey. Each session prints it in its own
+window when the turn ends, so the windows without it at the bottom are still
+working or waiting for a permission answer.
+
 **How do I get notified when Claude Code finishes?**
 Install monkey-done. Every finished turn ends with the monkey in your
 terminal. If you also want a desktop notification or a sound, add a
@@ -129,7 +138,7 @@ new session after installing, and make sure `MONKEY_DONE` isn't `off`.
 Nothing shows in non-interactive `claude -p` runs.
 
 **The lines are broken.**
-The art is 123 columns wide. In a narrower window the lines wrap; widen the
+The art is 124 columns wide. In a narrower window the lines wrap; widen the
 terminal or lower the font size.
 
 **Can I use my own picture?**
@@ -158,10 +167,11 @@ install-codex.sh                  Codex CLI installer
 
 ## Po polsku
 
-**monkey-done** to plugin do Claude Code (z instalatorem dla Codex CLI), który
-po każdej zakończonej turze agenta wyświetla w terminalu małpkę z mema
-„monkey puppet” w ASCII. Jednym rzutem oka widzisz, czy Claude jeszcze
-pracuje, czy już czeka na Ciebie.
+Przy wielu otwartych oknach terminala trudno zauważyć, w którym Claude Code już
+skończył, a w którym jeszcze pracuje. **monkey-done** to plugin do Claude Code
+(z instalatorem dla Codex CLI), który na koniec każdej odpowiedzi agenta
+wyświetla w terminalu małpkę z mema „monkey puppet” w ASCII. Okno z małpką na
+dole to okno, które czeka na Ciebie.
 
 ### Instalacja w Claude Code
 
@@ -196,7 +206,7 @@ zakończenia tury.
 
 ### Wskazówki
 
-- Małpka ma 123 kolumny szerokości. W węższym oknie linie się zawiną.
+- Małpka ma 124 kolumny szerokości. W węższym oknie linie się zawiną.
 - W trybie `claude -p` nic się nie wyświetla.
 - Skill `monkey-done`: poproś Claude'a „pokaż małpkę” albo „wyłącz małpkę”.
 - Własna grafika: edytuj `assets/monkey.txt` i uruchom `python3 scripts/build_json.py`.

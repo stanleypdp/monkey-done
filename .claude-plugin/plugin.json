@@ -1,7 +1,7 @@
 {
   "name": "monkey-done",
   "version": "1.0.0",
-  "description": "Know when Claude Code is finished: prints the monkey puppet meme as ASCII art in your terminal after every turn. Stop hook, no tokens, no dependencies.",
+  "description": "See which Claude Code terminal has finished: prints the monkey puppet meme as ASCII art at the end of every turn. A Stop hook that uses no tokens.",
   "author": {
     "name": "Piotr",
     "url": "https://github.com/stanleypdp"
