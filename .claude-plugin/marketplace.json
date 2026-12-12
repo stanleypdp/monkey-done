@@ -1,0 +1,14 @@
+{
+  "name": "monkey-done",
+  "owner": { "name": "Piotr", "url": "https://github.com/__OWNER__" },
+  "metadata": { "description": "The monkey puppet tells you Claude is done." },
+  "plugins": [
+    {
+      "name": "monkey-done",
+      "source": "./",
+      "description": "Monkey puppet ASCII art after every finished turn in Claude Code.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}

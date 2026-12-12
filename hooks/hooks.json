@@ -1,0 +1,16 @@
+{
+  "description": "Show the monkey puppet ASCII art every time the agent finishes its turn",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/scripts/monkey.sh\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

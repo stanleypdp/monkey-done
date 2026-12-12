@@ -1,0 +1,12 @@
+{
+  "name": "monkey-done",
+  "version": "1.0.0",
+  "description": "Shows the monkey puppet meme as ASCII art every time Codex finishes its turn.",
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Monkey Done",
+    "category": "Productivity",
+    "shortDescription": "Monkey puppet ASCII art when the turn is done"
+  }
+}
