@@ -1,6 +1,6 @@
 {
   "name": "monkey-done",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "See which Claude Code terminal has finished: prints the monkey puppet meme as ASCII art at the end of every turn. A Stop hook that uses no tokens.",
   "author": {
     "name": "Piotr",

@@ -1,6 +1,6 @@
 ---
 name: monkey-done
-description: Shows, explains, mutes or fixes the monkey puppet ASCII art that the monkey-done plugin prints in the terminal when Claude Code or Codex finishes a turn. Use it whenever the person mentions the monkey, the monkey puppet meme, the done banner, a notification when Claude is finished, or asks how to tell that the agent has finished or which of several terminals is done, or wants to mute, re-enable, uninstall or troubleshoot it, even if they don't name the plugin.
+description: Use when the person mentions the monkey, the monkey puppet meme or the done banner in Claude Code or Codex. Covers installing it, turning it on or off, showing it, uninstalling it, and fixing it when it doesn't appear or looks broken. Also use when they ask how to tell that the agent has finished, or which of several terminals is done, even if they don't name the monkey-done plugin.
 ---
 
 # Monkey done
@@ -8,8 +8,44 @@ description: Shows, explains, mutes or fixes the monkey puppet ASCII art that th
 The monkey-done plugin adds one `Stop` hook. Every time the agent finishes a
 turn, the hook prints the two-panel monkey puppet meme (`assets/monkey.txt`)
 in the terminal, so a person with several terminal windows open can see which
-session has finished. The skill exists so that you can answer questions about that banner and
-change its behaviour without guessing.
+session has finished. Use this skill to install the banner, change it or
+answer questions about it.
+
+## Turn it on: check for the plugin first
+
+This file can't show the monkey after every turn. The plugin's `Stop` hook does
+that, so a copied SKILL.md needs the plugin installed next to it. For "turn on
+the monkey", "install the monkey" or "the monkey doesn't show up" in Claude
+Code:
+
+1. Run `claude plugin list` and look for `monkey-done@monkey-done`.
+2. **Not listed:** install it.
+
+   ```sh
+   claude plugin marketplace add stanleypdp/monkey-done && claude plugin install monkey-done@monkey-done
+   ```
+
+   If the person asked to install it or turn it on, that is their go-ahead. If
+   they only reported that it doesn't show up, say that the plugin is missing
+   and ask before installing.
+3. **Listed but disabled:** run `claude plugin enable monkey-done@monkey-done`,
+   with the same rule about asking.
+4. **Listed and enabled:** go to "It doesn't show up" below.
+5. Run `claude plugin list` again, then tell the person that the monkey appears
+   by itself from their next session.
+
+If the install is blocked or denied, or the `claude` command isn't available in
+the shell, stop there and don't try another route. Give the person these two
+lines to type in their session:
+
+```text
+/plugin marketplace add stanleypdp/monkey-done
+/plugin install monkey-done@monkey-done
+```
+
+In Codex, the person runs the installer from
+https://github.com/stanleypdp/monkey-done#install-in-codex-cli and trusts the
+hook once in `/hooks`.
 
 ## How it works
 
@@ -26,7 +62,8 @@ change its behaviour without guessing.
 ## Common requests
 
 **Show the monkey now.** Read `assets/monkey.txt` from this plugin and put it
-in a fenced code block, unchanged, so the spacing survives.
+in a fenced code block, unchanged, so the spacing survives. If the file isn't
+there, only the skill was copied: offer to install the plugin.
 
 **Turn it off for now.** Tell the person to run `export MONKEY_DONE=off` in
 the shell they start `claude` or `codex` from (the hook inherits that

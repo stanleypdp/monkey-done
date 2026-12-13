@@ -10,9 +10,26 @@ has finished and which is still working. **monkey-done** is a Claude Code plugin
 the end of every finished turn. The window with the monkey at the bottom is the
 one waiting for you.
 
+## Install: paste one line
+
 ```sh
 claude plugin marketplace add stanleypdp/monkey-done && claude plugin install monkey-done@monkey-done
 ```
+
+Open a new Claude Code session and the monkey appears by itself after every
+answer.
+
+**Prefer to let Claude do it?** Paste this into Claude Code:
+
+```text
+Install the plugin from github.com/stanleypdp/monkey-done
+```
+
+**Copied only the skill?** Paste the same sentence. monkey-done is a plugin, and
+its `Stop` hook is what shows the monkey. SKILL.md alone can't do that.
+
+Claude may ask for permission first, because the plugin adds a hook. If your
+permission settings block the install, use the terminal line above.
 
 ```text
  ____________________________________________________________  ____________________________________________________________
@@ -65,13 +82,8 @@ answering and hands control back to you, so a long session shows it many times.
 
 ## Install in Claude Code
 
-One command in your terminal:
-
-```sh
-claude plugin marketplace add stanleypdp/monkey-done && claude plugin install monkey-done@monkey-done
-```
-
-Or inside a Claude Code session:
+Use the [one-line install](#install-paste-one-line) above, or type this inside a
+Claude Code session:
 
 ```text
 /plugin marketplace add stanleypdp/monkey-done
@@ -146,8 +158,8 @@ lower the font size.
 Edit `assets/monkey.txt` (plain ASCII) and run `python3 scripts/build_json.py`.
 
 **Is there a skill too?**
-Yes, `skills/monkey-done/SKILL.md`. Ask Claude to "show the monkey" or "turn
-the monkey off" and it knows what to do.
+Yes, `skills/monkey-done/SKILL.md`, and the plugin includes it. Ask Claude to
+"turn on the monkey", "show the monkey" or "turn the monkey off".
 
 ## Repository layout
 
